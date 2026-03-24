@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<link rel="stylesheet" href="{% static 'css/style.css'%}">
+<body>
+    <a href="{% url 'my_about'%}">About us</a><br>
+    <a href="{% url 'my_contact'%}">Contact us</a><br>
+    <a href="{% url 'my_contact'%}">Gallery</a><br>
+    <a href="{% url 'my_contact'%}">Home</a><br>
+    <a href="{% url 'my_contact'%}">Service</a>
+    <h2>This is my home page</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit architecto ad perspiciatis molestias quibusdam, adipisci officiis iusto minus quam, enim maxime quos, 
+    voluptatum iste alias fugiat possimus distinctio rem omnis?Numquam cum quo, perspiciatis dicta, ut velit delectus dolores corporis deserunt ratione autem corrupti rerum
+     deleniti aut ea labore est vel aliquam nulla aperiam dolor similique veritatis? Facere, consectetur alias.
+    </p>
+    <img src="{%static 'images/IMG_7667.jpeg'%}" alt="" height 300 width 300>
+
+</body>
+</html>
